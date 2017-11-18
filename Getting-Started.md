@@ -5,6 +5,6 @@
 + [Documentation](https://git-scm.com/documentation)
 
 ## Node
-+ [Install using your OS package manager](https://nodejs.org/en/download/package-manager/)
++ [Installing Node.js via package manager](https://nodejs.org/en/download/package-manager/)
 + [Download directly](https://nodejs.org/en/download/)
 
